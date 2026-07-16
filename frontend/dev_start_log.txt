@@ -1,0 +1,87 @@
+
+> frontend@0.1.0 dev
+> next dev --turbopack
+
+ ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\vijay\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\package-lock.json
+
+ ΓÜá Port 3000 is in use by an unknown process, using available port 3001 instead.
+   Γû▓ Next.js 15.5.20 (Turbopack)
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.29.41:3001
+
+ Γ£ô Starting...
+ Γ£ô Ready in 15.4s
+ Γùï Compiling / ...
+
+-----
+FATAL: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\vijay\AppData\Local\Temp\next-panic-4c751e5fbc775f28a71139961bc44488.log.
+
+To help make Turbopack better, report this error by clicking here.
+-----
+
+ Γ£ô Compiled / in 144.8s
+ Γùï Compiling /_error ...
+ Γ£ô Compiled /_error in 14.3s
+
+-----
+FATAL: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\vijay\AppData\Local\Temp\next-panic-4c751e5fbc775f28a71139961bc44488.log.
+
+To help make Turbopack better, report this error by clicking here.
+-----
+
+ GET / 500 in 11470ms
+ Γùï Compiling /favicon.ico ...
+ Γ£ô Compiled /favicon.ico in 37.6s
+ GET /favicon.ico 200 in 38939ms
+
+-----
+FATAL: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\vijay\AppData\Local\Temp\next-panic-4c751e5fbc775f28a71139961bc44488.log.
+
+To help make Turbopack better, report this error by clicking here.
+-----
+
+ Γ¿» [Error: ENOENT: no such file or directory, open 'C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\.next\static\development\_buildManifest.js.tmp.970ygimrbto'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\vijay\\OneDrive\\Desktop\\intern erp\\frontend\\.next\\static\\development\\_buildManifest.js.tmp.970ygimrbto'
+}
+[Error [TurbopackInternalError]: reading file C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\node_modules\recharts\es6\state\selectors\combiners\combineRealScaleType.js
+
+Caused by:
+- The process cannot access the file because it is being used by another process. (os error 32)
+
+Debug info:
+- Execution of TaskId { id: 2147483665 } transient failed
+- Execution of get_written_endpoint_with_issues_operation failed
+- Execution of PlainIssue::from_issue failed
+- Execution of PlainSource::from_source failed
+- Execution of <FileSource as Asset>::content failed
+- Execution of <DiskFileSystem as FileSystem>::read failed
+- reading file C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\node_modules\recharts\es6\state\selectors\combiners\combineRealScaleType.js
+- The process cannot access the file because it is being used by another process. (os error 32)] {
+  location: undefined
+}
+ Γ¿» [Error: ENOENT: no such file or directory, open 'C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\.next\static\development\_buildManifest.js.tmp.eb7q4f1k2t'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\vijay\\OneDrive\\Desktop\\intern erp\\frontend\\.next\\static\\development\\_buildManifest.js.tmp.eb7q4f1k2t'
+}
+[Error: ENOENT: no such file or directory, open 'C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\.next\static\development\_buildManifest.js.tmp.ba1wjrz63ni'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\vijay\\OneDrive\\Desktop\\intern erp\\frontend\\.next\\static\\development\\_buildManifest.js.tmp.ba1wjrz63ni'
+}
+ Γ¿» [Error: ENOENT: no such file or directory, open 'C:\Users\vijay\OneDrive\Desktop\intern erp\frontend\.next\static\development\_buildManifest.js.tmp.45tlp3dc6hu'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\vijay\\OneDrive\\Desktop\\intern erp\\frontend\\.next\\static\\development\\_buildManifest.js.tmp.45tlp3dc6hu'
+}
